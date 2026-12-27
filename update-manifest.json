@@ -1,1 +1,8 @@
-{"packageName": "com.ariel.templeeye", "versionCode": 2, "versionName": "2.0.0", "apkUrl": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/download/v2.0.0/temple-of-the-eye-v2.0.0.apk", "sha256": "2df9ce81a095f7c76d1a1cd252c03df5a6b5904ef40f51e7516701b67a0f1829", "releaseNotes": "Temple of the Eye 2.0.0: true 3D third-person action-adventure. Vast temple-city, giant red eye, rune bridge, knights, mechanical wolf, gear shaft, colossus boss."}
+{
+  "packageName": "com.ariel.templeeye",
+  "versionCode": 3,
+  "versionName": "3.0.0",
+  "apkUrl": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/download/v3.0.0/temple-of-the-eye-v3.0.0.apk",
+  "sha256": "d06aff2f521126bf65c20eee97c3b2fbe285afed59c0c90a54802ff67e000a47",
+  "releaseNotes": "Temple of the Eye 3.0.0: robust collision (no falling through floors/bridges/platforms), high-end graphics overhaul - dynamic shadows, detailed hero/knights/mechanical wolf/colossus, teal temple-city, brass gears, giant red eye."
+}
